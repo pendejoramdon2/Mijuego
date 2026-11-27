@@ -1,6 +1,6 @@
 {
   "name": "Prototipo RPG",
-  "short_name": "Mi Juego",
+  "short_name": "fnaf the world",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
